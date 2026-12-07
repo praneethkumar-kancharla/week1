@@ -1,0 +1,18 @@
+expense_id,date,category,amount,payment_method,description
+E001,2026-01-02,Food,250.0,UPI,Lunch
+E002,2026-01-03,Transport,120.0,Cash,Bus fare
+E003,2026-01-04,Shopping,899.0,Card,Headphones
+E004,2026-01-05,Food,180.0,UPI,Breakfast
+E005,2026-01-06,Bills,1500.0,Bank Transfer,Electricity
+E006,2026-01-07,Transport,80.0,Cash,Auto
+E007,2026-01-08,Food,,UPI,Dinner - amount missing
+E008,2026-01-09,,450.0,Card,Category missing
+E009,,Shopping,1200.0,Card,Date missing
+E010,2026-01-11,Bills,650.0,,Payment method missing
+E011,2026-01-12,Health,300.0,UPI,Medicine
+E012,2026-01-13,Food,0.0,Cash,Zero-value boundary record
+E003,2026-01-14,Shopping,499.0,Card,Duplicate ID - later entry
+E005,2026-01-15,Bills,700.0,UPI,Duplicate ID - later entry
+E006,2026-01-07,Transport,80.0,Cash,Auto
+E013,2026-01-16,Travel,-200.0,UPI,Invalid negative amount
+E014,2026-01-17,Entertainment,220.0,Cash,Movie
